@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Diya Nambiar — Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand">DN</div>
+  <nav class="top-nav">
+    <a href="#home">Home</a>
+    <a href="#skills-projects">Skills & Projects</a>
+    <a href="#certs">Certificates</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="page reveal container">
+  <div class="two-col">
+    <div class="card center">
+      <img class="profile" src="profile.jpg" alt="Profile">
+      <h1>Diya Nambiar</h1>
+      <p class="regno">RA2411003010959</p>
+      <p class="tagline">Aspiring Software Engineer</p>
+
+      <div class="contact-buttons">
+        <a class="btn" href="mailto:dn2664@srmist.edu.in">📧 Email</a>
+        <a class="btn" href="https://github.com/Diya610" target="_blank">🐙 GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/diya-nambiar-18091b331" target="_blank">🔗 LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>About Me</h2>
+     <p>
+  I am currently a Computer Science Engineering student at SRM Institute of Science and Technology,
+  passionate about exploring how technology can solve real-world problems. I enjoy learning through
+  hands-on projects and actively improving my skills in both frontend and backend development.
+  I have experience working with Java, JavaScript, HTML/CSS, MySQL, Git and modern tools that
+  help build interactive and user-friendly web applications.
+
+</p>
+
+      <div class="chips">
+        <span class="chip">Java</span><span class="chip">JavaScript</span>
+        <span class="chip">React</span><span class="chip">HTML & CSS</span>
+        <span class="chip">MySQL</span><span class="chip">Git & GitHub</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills-projects" class="page reveal container">
+  <h2 class="section-title">Skills & Projects</h2>
+
+  <div class="grid3">
+    <article class="card lift">
+      <h3>Learn & Earn Rewards</h3>
+      <p>A gamified learning platform where users earn points by completing tasks.</p>
+      <a class="link" href="https://learn-earn-rewards.vercel.app" target="_blank">🔗 Live</a>
+    </article>
+
+    <article class="card lift">
+      <h3>Password Strength Checker</h3>
+      <p>Real-time password strength detection.</p>
+      <a class="link" href="https://github.com/Diya610/PASSWORD-CHECKER.git" target="_blank">🔗 GitHub</a>
+    </article>
+
+    <article class="card lift">
+      <h3>Cozy Notes</h3>
+      <p>Minimal note-writing app.</p>
+      <a class="link" href="https://github.com/Diya610/cozy-notes.git" target="_blank">🔗 GitHub</a>
+    </article>
+  </div>
+</section>
+
+<section id="certs" class="page reveal container">
+  <h2 class="section-title">Certificates & E-Curricula</h2>
+
+  <div class="grid2">
+    <figure class="card image-card landscape"><img src="nptel.jpg" alt="NPTEL Certificate"></figure>
+    <figure class="card image-card landscape"><img src="ecir.jpg" alt="E-Curricula Certificate"></figure>
+  </div>
+
+  <div class="grid3 center-row">
+    <figure class="card image-card portrait"><img src="cert1.jpg" alt="Certificate 1"></figure>
+    <figure class="card image-card portrait"><img src="cert2.jpg" alt="Certificate 2"></figure>
+    <figure class="card image-card portrait"><img src="cert3.jpg" alt="Certificate 3"></figure>
+  </div>
+</section>
+
+<section id="contact" class="page reveal container">
+  <div class="two-col">
+    <div class="card center">
+      <h2>HackerRank</h2>
+      <p>✔ 2 Easy • ✔ 2 Medium • ✔ 2 Hard</p>
+      <a class="btn" href="https://www.hackerrank.com/profile/dn2664" target="_blank">View Profile</a>
+    </div>
+
+    <div class="card center">
+      <h2>Contact Info</h2>
+      <p>📧 dn2664@srmist.edu.in</p>
+      <p>🐙 github.com/Diya610</p>
+      <p>🔗 diya-nambiar-18091b331</p>
+    </div>
+  </div>
+</section>
+
+<footer class="container">© <span id="year"></span> Diya Nambiar</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+const els=document.querySelectorAll(".reveal");
+const reveal=()=>{els.forEach(el=>{if(el.getBoundingClientRect().top<window.innerHeight*.9)el.classList.add("visible")})}
+window.addEventListener("scroll",reveal);window.addEventListener("load",reveal);
+</script>
+
+</body>
+</html>
